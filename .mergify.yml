@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: comment on test PR
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "Mergify test rule"
